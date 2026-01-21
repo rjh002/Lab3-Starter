@@ -15,7 +15,7 @@ public class App extends Application {
     public void start(Stage primaryStage) {
         InMemoryDataSource dataSource = InMemoryDataSource.getDefaultDataSource();
 
-        ExpenseRepository repository = new ExpenseReposiotry(dataSource);
+        ExpenseRepository repository = new ExpenseRepository(dataSource);
 
         Model model = new Model(repository);
 
