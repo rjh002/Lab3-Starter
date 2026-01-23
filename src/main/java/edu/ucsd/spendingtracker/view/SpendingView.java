@@ -7,6 +7,7 @@ import javafx.scene.text.*;
 
 public class SpendingView extends BorderPane {
     private VBox listContainer;
+    private Button summaryButton;
 
 
     public SpendingView() {
@@ -16,12 +17,16 @@ public class SpendingView extends BorderPane {
        
         Text title = new Text("Spending Tracker");
         title.setStyle("-fx-font-weight: bold; -fx-font-size: 24;");
-       
+        
+        //Add in SummaryButton
+        summaryButton = new Button("See Summary");
+        summaryButton.setPrefWidth(150);
+        headerBox.getChildren().addAll(title, summaryButton);
+
         listContainer = new VBox(5);
         ScrollPane scroller = new ScrollPane(listContainer);
         scroller.setFitToWidth(true);
         scroller.setStyle("-fx-background-color: transparent; -fx-background: #FFFFFF;");
-
 
         this.setTop(headerBox);
         this.setCenter(scroller);
@@ -49,6 +54,12 @@ public class SpendingView extends BorderPane {
 
         row.getChildren().addAll(new Label(idx + "."), nameL, catL, amtL);
         listContainer.getChildren().add(row);
+    }
+
+
+    //Exercise 1
+    public Button getSummaryButton() {
+        return summaryButton;
     }
 }
 

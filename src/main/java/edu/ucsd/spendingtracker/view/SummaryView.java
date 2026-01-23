@@ -8,7 +8,6 @@ public class SummaryView extends VBox {
     private Label totalLabel = new Label();
     private Button backButton = new Button("Back to Expenses");
 
-
     public SummaryView() {
         this.setAlignment(Pos.CENTER);
         this.setSpacing(20);
@@ -28,9 +27,9 @@ public class SummaryView extends VBox {
         totalLabel.setText("$" + String.format("%.2f", total));
     }
 
-
     public Button getBackButton() {
         return backButton;
     }
+
 }
 

@@ -17,4 +17,19 @@ public class Model {
     public List<Expense> getExpenses(){
         return repository.getExpenses();
     }
+
+    //Exercise 1
+    public double getTotalSpending(){
+        //Track the total spending
+        double spending = 0.0;
+        //For all expenses
+        for(Expense e : repository.getExpenses()){
+            //Total up each expense
+            spending = spending + e.getAmount();
+        }
+        //Returnt the total expenses
+        return spending;
+    }
+
+
 }
