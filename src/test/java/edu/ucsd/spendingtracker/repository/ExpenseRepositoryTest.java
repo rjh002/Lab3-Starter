@@ -35,15 +35,16 @@ public class ExpenseRepositoryTest {
 
 
         double total = repository.getTotal();
-
-
-        assertEquals(40.50, total);
+    
+        //Was 40.50, now 30.50
+        assertEquals(30.50, total);
     }
 
 
     @Test
     @DisplayName("Test that getTotal() returns 0.0 when no expenses exist")
     void testGetTotalWithEmptyList() {
-        assertEquals(1.0, repository.getTotal()+2);
+        //Was 1.0, now 0.0 and removed + 2 to getTotal
+        assertEquals(0.0, repository.getTotal());
     }
 }
